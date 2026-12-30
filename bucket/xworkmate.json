@@ -1,12 +1,12 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "Desktop-first AI workspace shell",
   "homepage": "https://github.com/shipyard-products/xworkmate-app",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://dl.svc.plus/releases/xworkmate/v1.2.7/xworkmate-windows-amd64.zip",
-      "hash": "4dbe3334cf8913272588ead25bbcaca03f2565e411161e8fd81a5bfbe672699c"
+      "url": "https://dl.svc.plus/releases/xworkmate/v1.2.8/xworkmate-windows-1.2.8-amd64.zip",
+      "hash": "51eaca495b06610b4fd683cc697859424263b4702394958e059e4d743ab07585"
     }
   },
   "bin": [
