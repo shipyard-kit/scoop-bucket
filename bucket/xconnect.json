@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Cross-platform secure connectivity and workspace client",
   "homepage": "https://github.com/shipyard-products/xconnect-app",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://dl.svc.plus/releases/xconnect/latest-51761925783-3772c3c/xconnect-windows.zip",
-      "hash": "fd7992380be02abf0d84e19d74732b7a56e41793c69d129ef43a2054d626aa1f"
+      "url": "https://dl.svc.plus/releases/xconnect/latest-52512369047-a4256e7/xconnect-windows-latest-52512369047-a4256e7.zip",
+      "hash": "870d6b4b97202ce538d201e81bd3c2f1106bec671203a2eb818e33acffbff388"
     }
   },
   "bin": [
