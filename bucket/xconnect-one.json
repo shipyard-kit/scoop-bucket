@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-31",
+  "version": "2027-01-01",
   "description": "Unified AI workspace CLI, desktop app, and zero-lab runtime",
   "homepage": "https://github.com/shipyard-products/xconnect-one",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://dl.svc.plus/releases/xconnect-one/v2026-12-31/xconnect-one-windows-amd64.zip",
-      "hash": "70500ca5cbe0dbd3252e3cf2eeb54e47dbed57718615b5cc0c97f600a1ad413f"
+      "url": "https://dl.svc.plus/releases/xconnect-one/v2027-01-01/xconnect-one-windows-amd64.zip",
+      "hash": "89c99fd13ac4b25139d053ff98134f68f8919c977bd0d6d0ff52a8bdf54b03f0"
     }
   },
   "bin": [
