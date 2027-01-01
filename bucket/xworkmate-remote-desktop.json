@@ -1,0 +1,18 @@
+{
+  "version": "2027-01-01",
+  "description": "Cross-platform remote desktop agent and WebRTC bridge for XWorkmate",
+  "homepage": "https://github.com/shipyard-products/xworkmate-remote-desktop",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://dl.xworktech.com",
+      "hash": "42a230486aafbe3921a23614faa1dca3807908397675bdb509ac50a6123f7a52"
+    }
+  },
+  "bin": [
+    [
+      "xworkmate-remote-desktop-windows-amd64.exe",
+      "xworkmate-remote-desktop"
+    ]
+  ]
+}

@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://dl.svc.plus/releases/xconnect-one/v2027-01-01/xconnect-one-windows-amd64.zip",
+      "url": "https://dl.xworktech.com/releases/xconnect-one/v2027-01-01/xconnect-one-windows-amd64.zip",
       "hash": "89c99fd13ac4b25139d053ff98134f68f8919c977bd0d6d0ff52a8bdf54b03f0"
     }
   },

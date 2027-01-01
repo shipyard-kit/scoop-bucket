@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://dl.svc.plus/releases/xworkmate/v2027-01-01/xworkmate-windows-1.2.10-amd64.zip",
+      "url": "https://dl.xworktech.com/releases/xworkmate/v2027-01-01/xworkmate-windows-1.2.10-amd64.zip",
       "hash": "2e30763aa7e90e43fea8c7026777c6fdd83f53d475a689b3c6590e8e899cc7a7"
     }
   },
